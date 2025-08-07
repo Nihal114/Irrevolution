@@ -1,0 +1,22 @@
+DASHBOARD URL's:
+
+Exclusive summary: 
+https://public.tableau.com/app/profile/nihal.shankar.karanam/viz/ProjectFileSmartBridge_17545574830910/ProductInsightsDashboard?publish=yes
+
+Product Insights : 
+https://public.tableau.com/app/profile/nihal.shankar.karanam/viz/ProjectFileSmartBridge_17545574830910/ProductInsightsDashboard?publish=yes
+
+Market Share : 
+https://public.tableau.com/app/profile/nihal.shankar.karanam/viz/ProjectFileSmartBridge_17545574830910/MarketShareDashboard?publish=yes
+
+Sales and Revenue Trends : 
+https://public.tableau.com/app/profile/nihal.shankar.karanam/viz/ProjectFileSmartBridge_17545574830910/SalesRevenueTrendsDashboard?publish=yes
+
+
+STORIES:
+
+Market Power : 
+https://public.tableau.com/app/profile/nihal.shankar.karanam/viz/ProjectFileSmartBridge_17545574830910/MarketPowerStory?publish=yes
+
+Cracking the Market Story : 
+https://public.tableau.com/app/profile/nihal.shankar.karanam/viz/ProjectFileSmartBridge_17545574830910/CrackingtheMarketStory?publish=yes
